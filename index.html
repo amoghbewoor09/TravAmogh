@@ -149,6 +149,8 @@
             </div>
         </section>
 
+
+
         <section class="discover section" id="treks">
             <h2 class="section__title">Discover the most attractive Treks</h2>
             <h6 class="section__title" style="font-size: 0.8rem;">Slide Left/Right</h6>
@@ -243,14 +245,14 @@
             </div>
             <a href="Trek_Buran_Ghati.html"><button class="post-button">Read More</button></a>
             </div>
-            
+
             </div>
             </div>
         </section>
 
 
         <!--==================== DISCOVER ====================-->
-        <section class="discover section" id="waterfalls">
+        <section class="discover section">
             <h2 class="section__title">Unveiling the<br> Spectacular Waterfalls</h2>
             <h6 class="section__title" style="font-size: 0.8rem;">Slide Left/Right</h6>
             <div class="discover__container container swiper-container">
@@ -304,7 +306,7 @@
 
 
         <!--==================== DISCOVER ====================-->
-        <section class="discover section" id="beaches">
+        <section class="discover section">
             <h2 class="section__title">Coastal Expeditions</h2>
             <h6 class="section__title" style="font-size: 0.8rem;">Slide Left/Right</h6>
             <div class="discover__container container swiper-container">
@@ -391,7 +393,7 @@
 
 
         <!--==================== DISCOVER ====================-->
-        <section class="discover section" id="spiritual">
+        <section class="discover section">
             <h2 class="section__title">Adrenaline Junkie</h2>
             <h6 class="section__title" style="font-size: 0.8rem;">Slide Left/Right</h6>
             <div class="discover__container container swiper-container">
@@ -438,7 +440,7 @@
 
 
         <!--==================== DISCOVER ====================-->
-        <section class="discover section" id="spiritual">
+        <section class="discover section">
             <h2 class="section__title">Spiritually Charged</h2>
             <h6 class="section__title" style="font-size: 0.8rem;">Slide Left/Right</h6>
             <div class="discover__container container swiper-container">
@@ -493,7 +495,8 @@
 
 
         <!--==================== PLACES ====================-->
-        <section class="place section" id="place">
+
+        <section class="discover section" id="place">
             <h2 class="section__title">Upcoming Places to Explore</h2>
 
             <div class="place__container container grid">
@@ -634,9 +637,8 @@
 
 
 
-
         <!--==================== SUBSCRIBE ====================-->
-        <section class="subscribe section">
+        <section class="subscribe section" id="subscribePage">
             <div class="subscribe__bg">
                 <div class="subscribe__container container">
                     <h2 class="section__title subscribe__title">Subscribe to <br> TravAmogh</h2>
@@ -802,39 +804,8 @@
     </script>
 
     <!-- Firebase SDKs -->
-<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js"></script>
-
-<script>
-const sections = document.querySelectorAll("section[id]");
-
-function scrollActive() {
-  let scrollY = window.pageYOffset;
-
-  sections.forEach(current => {
-    const sectionHeight = current.offsetHeight;
-    const sectionTop = current.offsetTop - 120;
-    const sectionId = current.getAttribute("id");
-    const link = document.querySelector('.nav__link[href="#' + sectionId + '"]');
-
-    if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
-      link.classList.add("active-link");
-    } else {
-      link.classList.remove("active-link");
-    }
-  });
-}
-
-window.addEventListener("scroll", scrollActive);
-
-
-
-</script>
-
-  
-
-
-
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js"></script>
 
 </body>
 
